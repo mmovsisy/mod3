@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/crossbow",
+  "textures": {
+    "layer0": "mythic_arsenal:item/voidpiercer_arbalest"
+  }
+}

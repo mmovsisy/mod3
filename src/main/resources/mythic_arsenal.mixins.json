@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.serverforge.mythicarsenal.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "PlayerEntityMixin",
+    "EnchantmentCompatibilityMixin",
+    "AnvilMenuMixin",
+    "EnchantCommandMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

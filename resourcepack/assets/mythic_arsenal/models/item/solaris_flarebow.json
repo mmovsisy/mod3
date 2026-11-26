@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/bow",
+  "textures": {
+    "layer0": "mythic_arsenal:item/solaris_flarebow"
+  }
+}
